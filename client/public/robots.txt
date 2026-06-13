@@ -1,0 +1,36 @@
+# Klinik AURA - robots.txt
+# Arama motorlarına yol göstermek için
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
+Disallow: /*?*sort=
+Disallow: /*?*filter=
+
+# Crawl delay (saniye cinsinden)
+Crawl-delay: 1
+
+# Request rate
+Request-rate: 30/1m
+
+# Sitemap locations
+Sitemap: https://clinicaura.com/sitemap.xml
+Sitemap: https://clinicaura.com/sitemap-blog.xml
+Sitemap: https://clinicaura.com/sitemap-pages.xml
+
+# Google Bot
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Bing Bot
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Yandex Bot
+User-agent: YandexBot
+Allow: /
+Crawl-delay: 1
